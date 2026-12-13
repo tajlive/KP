@@ -1,14 +1,14 @@
 {
-  "resultat": "−507 kr",
+  "resultat": "−365 kr",
   "bevist": false,
-  "dsr": 0.367,
-  "lukkedeLots": 193,
-  "winRate": 44.6,
+  "dsr": 0.385,
+  "lukkedeLots": 120,
+  "winRate": 44.2,
   "symbol": "SOL-USDT",
   "dager": 90,
   "kapital": "10 000 USDT (≈100 000 kr)",
-  "holdBelop": "−4 388 kr",
-  "holdPct": -43.9,
-  "beregnet": "2026-12-06T06:51:36.654Z",
+  "holdBelop": "−4 285 kr",
+  "holdPct": -42.8,
+  "beregnet": "2026-12-13T06:56:40.693Z",
   "disclaimer": "Historisk avkastning er ingen garanti for fremtidig avkastning."
 }
